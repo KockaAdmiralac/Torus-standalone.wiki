@@ -1,0 +1,40 @@
+'''Torus-standalone''' is a standalone version of [https://github.com/Monchoman45/Torus Torus], a chat client originally made by [https://github.com/Monchoman45 Monchoman45] ([http://c.wikia.com/wiki/User:Monchoman45 user] • [http://c.wikia.com/wiki/User_talk:Monchoman45 talk] • [http://c.wikia.com/wiki/Special:Contribs/Monchoman45 contribs]) and then after major changes made compatible with [https://electron.atom.io Electron] by [https://github.com/KockaAdmiralac KockaAdmiralac] ([http://c.wikia.com/wiki/User:KockaAdmiralac user] • [http://c.wikia.com/wiki/User_talk:KockaAdmiralac talk] • [http://c.wikia.com/wiki/Special:Contribs/KockaAdmiralac contribs])
+
+More about Torus can be seen [http://monchbox.wikia.com/wiki/Torus here].
+
+== Comparison ==
+The table below lists pros and cons of using a Wikia Chat (Special:Chat), Torus, and Torus-standalone. It is most probably incomplete so feel free to add more content <!-- of course in favor of the standalone -->
+{|
+! 
+! Pros
+! Cons
+|-
+! Wikia Chat
+|
+* Is always updated with the server-side so if Wikia introduces something new it doesn't usually crash
+* It's usable on mobile devices, although not portable
+|
+* Has certain bugs with private messages
+* Doesn't have functionalities like pings, options etc. unless scripts are imported
+|-
+! Torus
+|
+* Has additional functionalities like pings, options, commands and themes
+* Comes with extension hooks
+* Supports joining multiple chats at once
+|
+* Is almost unusable on mobile devices
+* Data about options and pings sometimes gets cleared
+|-
+! Torus-standalone
+|
+* Has almost all functionality from the web version, aside from some extensions
+* Fixes several bugs from the web version
+** Pings, options and cache are saved correctly
+** Desktop notifications on pings
+** Avatars in the sidebar are on the fullest resolution they can be
+* Loads faster than Wikia Chat and web version of Torus
+|
+* ''Only'' works on desktop devices
+* Users in the <code>restricted-login</code> group cannot use it
+|}
