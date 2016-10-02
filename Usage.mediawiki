@@ -1,0 +1,21 @@
+== Download ==
+To download Torus, first go to the [https://github.com/KockaAdmiralac/Torus-standalone/releases releases page]. From there you'll be able to see the latest release and download it. Downloads are presented in the format of:
+: <tt>version-platform-architecture</tt>
+where
+* <code>version</code> is a version of Torus-standalone in the release
+* <code>platform</code> is the operative system the release is made for.
+** <code>win32</code> signifies Windows
+** <code>mas</code> signifies MacOS
+** <code>linux</code> signifies Linux (and it's distributions)
+* <code>architecture</code> is the processor architecture the release is made for, can be either <code>x32</code> or <code>x64</code>
+So, for example, `0.1.1-win32-x64.zip` means that it's a release for Windows platforms with x64 processor architecture, version 0.1.1.
+: ''Tip: if you don't know your processor architecture download any of the options for your platform.''
+
+== Use ==
+After the download of the program finishes, un-zip it with any available decompression options on your computer.
+=== Windows ===
+To start the program, you would need to open the un-zipped folder and run the application from <code>electron.exe</code>. 
+=== MacOS ===
+: ''Instructions upcoming''
+=== Linux ===
+: ''Instructions upcoming''
