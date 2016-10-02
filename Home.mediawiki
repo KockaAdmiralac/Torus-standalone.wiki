@@ -1,5 +1,5 @@
-= Torus-standalone =
-== About ==
-'''Torus-standalone''' is a standalone version of [https://github.com/Monchoman45/Torus Torus], a chat client originally made by [https://github.com/Monchoman45 Monchoman45] ([http://c.wikia.com/wiki/User:Monchoman45 user] • [http://c.wikia.com/wiki/User_talk:Monchoman45 talk] • [http://c.wikia.com/wiki/Special:Contribs/Monchoman45 contribs]) and then after major changes made compatible with [https://electron.atom.io Electron] by [https://github.com/KockaAdmiralac KockaAdmiralac] ([http://c.wikia.com/wiki/User:KockaAdmiralac user] • [http://c.wikia.com/wiki/User_talk:KockaAdmiralac talk] • [http://c.wikia.com/wiki/Special:Contribs/KockaAdmiralac contribs])
-
 This wiki is still a work-in-progress, so please post issues on [https://github.com/KockaAdmiralac/Torus-standalone/issues the issue board] or on my [http://c.wikia.com/wiki/User_talk:KockaAdmiralac Community Central Message Wall]
+
+== Table of Contents ==
+* [[About]]
+* [[Usage]]
